@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#cddee4"/>
+      <stop offset="0.55" stop-color="#d5e5e7"/>
+      <stop offset="1" stop-color="#c7e0d9"/>
+    </linearGradient>
+    <radialGradient id="accent" cx="68%" cy="34%" r="58%">
+      <stop offset="0" stop-color="#90b9c5" stop-opacity="0.74"/>
+      <stop offset="0.45" stop-color="#838da2" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#cddee4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#bg)"/>
+  <rect width="3840" height="2160" fill="url(#accent)"/>
+  <path d="M0 1600 C720 1320 1240 1760 1960 1480 C2680 1200 3120 1360 3840 1040 L3840 2160 L0 2160 Z" fill="#c8d7dc" opacity="0.72"/>
+  <path d="M0 1750 C760 1510 1260 1940 2040 1640 C2820 1340 3260 1530 3840 1290 L3840 2160 L0 2160 Z" fill="#adcbd4" opacity="0.38"/>
+  <text x="180" y="1900" font-family="Inter, system-ui, sans-serif" font-size="86" font-weight="700" fill="#344b51" opacity="0.82">Eternal Arctic</text>
+  <text x="184" y="1992" font-family="Inter, system-ui, sans-serif" font-size="36" fill="#6b8086" opacity="0.8">HypeShell light</text>
+</svg>
